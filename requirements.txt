@@ -1,0 +1,10 @@
+requests
+httpx
+protobuf
+pycryptodome
+psutil
+urllib3
+protobuf-decoder
+aiohttp
+cfonts
+imageio-ffmpeg
